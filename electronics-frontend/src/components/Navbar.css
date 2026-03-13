@@ -1,0 +1,28 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1e1e2f;
+color:white;
+padding:15px 30px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.cart-icon{
+font-size:18px;
+background:#ff9800;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cart-icon:hover{
+background:#e68900;
+transform:scale(1.05);
+}
